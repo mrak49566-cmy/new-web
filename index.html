@@ -1,11 +1,224 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Spice Valley Restaurant</title>
 </head>
-<body>
-    
+
+<body class="bg-gradient-to-b from-emerald-50 to-white text-gray-800">
+
+<!-- Navbar -->
+<nav class="bg-emerald-700 text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+
+        <h1 class="text-3xl font-bold">
+            🌿 Spice Valley
+        </h1>
+
+        <ul class="hidden md:flex space-x-8 font-medium">
+            <li><a href="#home" class="hover:text-orange-300 transition">Home</a></li>
+            <li><a href="#menu" class="hover:text-orange-300 transition">Menu</a></li>
+            <li><a href="#about" class="hover:text-orange-300 transition">About</a></li>
+            <li><a href="#hours" class="hover:text-orange-300 transition">Hours</a></li>
+            <li><a href="#gallery" class="hover:text-orange-300 transition">Gallery</a></li>
+            <li><a href="#contact" class="hover:text-orange-300 transition">Contact</a></li>
+        </ul>
+
+    </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="relative">
+
+    <img
+        src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1600&q=80"
+        alt="Spice Valley Restaurant Interior"
+        class="w-full h-screen object-cover"
+    >
+
+    <div class="absolute inset-0 bg-black/60"></div>
+
+    <div class="absolute inset-0 flex items-center justify-center text-center text-white px-6">
+
+        <div>
+            <h2 class="text-5xl md:text-7xl font-extrabold mb-6">
+                Taste The Real Spice
+            </h2>
+
+            <p class="text-xl md:text-2xl mb-8">
+                Fresh • Authentic • Premium Dining Experience
+            </p>
+
+            <a href="#menu"
+               class="bg-orange-500 hover:bg-orange-600 px-8 py-4 rounded-full
+               text-lg font-bold transition hover:scale-110 inline-block shadow-xl">
+                Explore Menu
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Menu -->
+<section id="menu" class="py-20">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <h2 class="text-5xl font-bold text-center mb-12">
+            Chef's Special Menu
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- Chicken Steak -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-4 hover:scale-105 transition">
+
+                <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1000&q=80"
+                     alt="Grilled Chicken Steak"
+                     class="h-56 w-full object-cover">
+
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold">Grilled Chicken</h3>
+                    <p class="text-gray-600 mt-2">Smoky grilled chicken with herbs & spices.</p>
+                    <p class="text-orange-600 font-bold text-xl mt-4">$11</p>
+                </div>
+
+            </div>
+
+            <!-- Biryani -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-4 hover:scale-105 transition">
+
+                <img src="https://images.unsplash.com/photo-1630851840633-0c8c3b7c6a3a?auto=format&fit=crop&w=1000&q=80"
+                     alt="Chicken Biryani"
+                     class="h-56 w-full object-cover">
+
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold">Chicken Biryani</h3>
+                    <p class="text-gray-600 mt-2">Traditional spicy biryani full of aroma.</p>
+                    <p class="text-orange-600 font-bold text-xl mt-4">$9</p>
+                </div>
+
+            </div>
+
+            <!-- Noodles -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-4 hover:scale-105 transition">
+
+                <img src="https://images.unsplash.com/photo-1557872943-16a5ac26437e?auto=format&fit=crop&w=1000&q=80"
+                     alt="Chinese Noodles"
+                     class="h-56 w-full object-cover">
+
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold">Spicy Noodles</h3>
+                    <p class="text-gray-600 mt-2">Asian style stir-fried noodles.</p>
+                    <p class="text-orange-600 font-bold text-xl mt-4">$8</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About -->
+<section id="about" class="bg-white py-20">
+
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+        <img src="https://images.unsplash.com/photo-1555992336-03a23c3c6a6d?auto=format&fit=crop&w=1200&q=80"
+             alt="Luxury Restaurant"
+             class="rounded-2xl shadow-xl hover:scale-105 transition">
+
+        <div>
+            <h2 class="text-5xl font-bold mb-6">About Spice Valley</h2>
+            <p class="text-gray-600 text-lg leading-8">
+                Spice Valley is a modern fusion restaurant serving authentic
+                Asian and continental dishes. Every meal is crafted with
+                fresh ingredients and bold flavors to give you a premium experience.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Hours -->
+<section id="hours" class="py-20 bg-emerald-100">
+
+    <div class="max-w-7xl mx-auto px-6 text-center">
+
+        <h2 class="text-5xl font-bold mb-10">Opening Hours</h2>
+
+        <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
+
+            <p class="py-3 border-b">Monday - Friday : 12:00 PM - 11:00 PM</p>
+            <p class="py-3 border-b">Saturday : 1:00 PM - 12:00 AM</p>
+            <p class="py-3">Sunday : 1:00 PM - 10:00 PM</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="py-20">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <h2 class="text-5xl font-bold text-center mb-12">Food Gallery</h2>
+
+        <div class="grid md:grid-cols-3 gap-6">
+
+            <img class="rounded-2xl h-72 w-full object-cover hover:scale-110 transition"
+                 src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80"
+                 alt="Luxury Food Plate">
+
+            <img class="rounded-2xl h-72 w-full object-cover hover:scale-110 transition"
+                 src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=1000&q=80"
+                 alt="Spicy Dish">
+
+            <img class="rounded-2xl h-72 w-full object-cover hover:scale-110 transition"
+                 src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=80"
+                 alt="Restaurant Food Set">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact" class="bg-white py-20">
+
+    <div class="max-w-7xl mx-auto px-6 text-center">
+
+        <h2 class="text-5xl font-bold mb-10">Contact Us</h2>
+
+        <div class="max-w-xl mx-auto bg-gray-100 p-8 rounded-2xl shadow-lg">
+
+            <p class="mb-4"><strong>📍 Address:</strong> Clifton Food Street, Karachi</p>
+            <p class="mb-4"><strong>📞 Phone:</strong> +92 300 9876543</p>
+            <p><strong>✉ Email:</strong> contact@spicevalley.com</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer class="bg-emerald-700 text-white py-6">
+
+    <div class="max-w-7xl mx-auto text-center">
+        <p>© 2026 Spice Valley Restaurant. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
 </body>
 </html>
